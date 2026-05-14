@@ -1,5 +1,4 @@
 import React, { useState } from 'react'
-import cover from '../assets/images/cover-javier.avif'
 
 const CoverSection = (props) => {
 
@@ -15,9 +14,9 @@ const CoverSection = (props) => {
     }
 
     return (
-        <div className='relative'>
-            <img className='rounded-3xl p-1 h-28 w-full object-cover object-top' src={props.cover} alt="cover image"/>
-            <button className='absolute top-2 right-3  px-4 py-2 bg-gray-200 rounded-full' 
+        <div className='relative overflow-hidden rounded-t-3xl'>
+            <img className='rounded-3xl p-1 h-28 w-full object-cover object-top transition-transform duration-500 hover:scale-105' src={props.cover} alt="cover image" loading="lazy"/>
+            <button className='absolute top-2 right-3  px-4 py-2 bg-black text-white rounded-full transition-colors duration-300 hover:bg-zinc-800' 
                 onClick={
                     clickHandler
                 }>{isFollowing? "Following" : "Follow"}

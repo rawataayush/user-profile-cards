@@ -1,14 +1,14 @@
-import avatar1 from "../assets/images/avatar-noah.jpg";
-import cover1 from "../assets/images/cover-noah.jpg";
+import avatar1 from "../assets/images/avatar-noah.webp";
+import cover1 from "../assets/images/cover-noah.webp";
 
-import avatar2 from "../assets/images/avatar-emma.jpg";
-import cover2 from "../assets/images/cover-emma.jpg";
+import avatar2 from "../assets/images/avatar-emma.webp";
+import cover2 from "../assets/images/cover-emma.webp";
 
-import avatar3 from "../assets/images/avatar-liam.jpg";
-import cover3 from "../assets/images/cover-liam.jpg";
+import avatar3 from "../assets/images/avatar-liam.webp";
+import cover3 from "../assets/images/cover-liam.webp";
 
-import avatar4 from "../assets/images/avatar-olivia.jpg";
-import cover4 from "../assets/images/cover-olivia.jpg";
+import avatar4 from "../assets/images/avatar-olivia.webp";
+import cover4 from "../assets/images/cover-olivia.webp";
 
 const usersData = [
     {
